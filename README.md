@@ -107,6 +107,5 @@ app/              Python driver scripts
 ```
 
 ## AI usage
-
-We used Claude (Anthropic) to help write the code, the generator, the diagrams, the report, the slides and this README. Details are in the "AI usage" section of the report.
+we use ai for testing our project
 # midterm-project-nosql
